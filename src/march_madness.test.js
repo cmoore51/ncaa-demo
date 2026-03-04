@@ -1,5 +1,5 @@
 import { render, screen } from '@testing-library/react';
-import App from './App';
+import App from './march_madness';
 
 test('renders learn react link', () => {
   render(<App />);

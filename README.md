@@ -24,6 +24,13 @@ See the section about [running tests](https://facebook.github.io/create-react-ap
 Builds the app for production to the `build` folder.\
 It correctly bundles React in production mode and optimizes the build for the best performance.
 
+### Fetching real NCAA data
+
+A helper is available at `src/utils/fetchLiveGames.js` which hits ESPN's
+scoreboard API and normalizes results to the same shape used by
+`makeDemoGames()`.  Import and call `getLiveGames()` if you'd like to
+populate the bracket with real-time scores instead of the demo data.
+
 The build is minified and the filenames include the hashes.\
 Your app is ready to be deployed!
 
